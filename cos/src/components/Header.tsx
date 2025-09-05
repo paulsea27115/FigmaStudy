@@ -1,10 +1,14 @@
-import styles from "@/components/style/header.module.css";
+import styles from "@/components/styles/header.module.css";
+import HeaderAds from "./HeaderAds";
+import HeaderInner from "./HeaderInner";
 
 export default function Header() {
   return (
     <header className={styles.header}>
-      <div></div>
-      <div></div>
+      <HeaderAds />
+      <div className={styles.headerMain}>
+        <HeaderInner />
+      </div>
     </header>
   );
 }

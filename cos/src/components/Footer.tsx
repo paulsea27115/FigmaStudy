@@ -1,4 +1,4 @@
-import styles from "@/components/style/footer.module.css";
+import styles from "@/components/styles/footer.module.css";
 
 export default function Footer() {
   return <footer className={styles.footer}></footer>;
